@@ -1,0 +1,33 @@
+[project]
+name = "retain-backend"
+version = "0.1.0"
+description = "Retain backend — self-hosted read-it-later that turns saved articles into spaced-repetition flashcards (FastAPI)."
+readme = "../README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Ravi Purushottam", email = "ravi.purushottamrajpurohit@gmail.com" },
+]
+requires-python = ">=3.11"
+keywords = ["read-it-later", "spaced-repetition", "flashcards", "fastapi", "self-hosted", "trafilatura"]
+classifiers = [
+    "Framework :: FastAPI",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Education",
+    "Topic :: Internet :: WWW/HTTP :: HTTP Servers",
+]
+
+[project.urls]
+Homepage = "https://github.com/ravipurohit1991/retain"
+Repository = "https://github.com/ravipurohit1991/retain"
+Issues = "https://github.com/ravipurohit1991/retain/issues"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]

@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/savebar.tsx","./src/components/sparkline.tsx","./src/lib/api.ts","./src/pages/dashboard.tsx","./src/pages/decks.tsx","./src/pages/library.tsx","./src/pages/reader.tsx","./src/pages/review.tsx","./src/pages/settings.tsx"],"version":"5.9.3"}
